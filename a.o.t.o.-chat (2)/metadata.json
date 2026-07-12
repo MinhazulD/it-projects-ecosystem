@@ -1,0 +1,6 @@
+{
+  "name": "A.O.T.O. Chat",
+  "description": "Anonymous Open Text Operations - A high-performance, ultra-minimalist data sharing platform with a stark monochrome terminal feed framed by dark blue and golden-brown side panels, featuring live world messages, private P2P chat, multimedia uploads, product listings with seller routing, and a live server log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

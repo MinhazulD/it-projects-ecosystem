@@ -1,0 +1,6 @@
+{
+  "name": "AOTO Ecosystem Hub",
+  "description": "Unified workspace, dashboard, and central event broker for the AOTO Federated Micro-Frontend Social Media Ecosystem, integrating Stream Center, Chat Workspace, AI Assistant, and Marketplace.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

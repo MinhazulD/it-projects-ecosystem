@@ -1,0 +1,56 @@
+npm install 
+
+npm run dev
+
+
+Step 1: The 3 Folders
+On your computer, create one master folder called "MY WORK." Inside it, create only these 3 folders:
+"ACTIVE" (Projects you are working on right now)
+"REFERENCE" (Things you need to keep but aren't working on, like receipts or templates)
+"DONE" (Finished projects)
+Step 2: The Project Rule
+For every project in your "ACTIVE" folder, do this:
+Create a folder with the Name of the Project.
+Inside that folder, put everything related to that project.
+Don't worry about sub-folders for now. Just put all the files for that project in its own house.
+Step 3: The "Master List" (The most important part)
+Create a simple document (a Word doc, a Note, or a physical piece of paper). Write this down:
+Project Name	What I need to do next
+Project A	Finish the report
+Project B	Email the client
+Project C	Pay the invoice
+How to use this every day:
+Morning: Look at your Master List. Pick ONE thing to do.
+Working: Open the folder for that project in your "ACTIVE" folder. Do the work.
+End of day: Save your files. Close all your windows.
+Friday: Look at your "Master List." Cross out what you finished. Write down what you need to do next week.
+Is this simpler? Does this feel like something you can set up in the next 10 minutes?
+2.6s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 1. Ensure you are on the main branch
+git branch -M main
+
+# 2. Add the remote URL (replace with your actual username)
+git remote add origin https://github.com/MinhazulD/Aoto-Streaming
+# 3. Force push your local code to the empty repository
+git push -u origin main
+
+
+
+

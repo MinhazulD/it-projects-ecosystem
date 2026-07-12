@@ -1,0 +1,6 @@
+{
+  "name": "Workspace Access Guard",
+  "description": "Minimalist identity, access, and compliance monitoring dashboard for Google Workspace organizations to oversee users, admins, risk alerts, and audit trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

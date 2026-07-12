@@ -1,0 +1,6 @@
+{
+  "name": "A.O.T.O. Chat",
+  "description": "Anonymous Open Text Operations - A stark, high-contrast monochrome data-sharing social platform featuring World Chat, Private Messaging, a Shared Data Gallery, and administrative profile management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

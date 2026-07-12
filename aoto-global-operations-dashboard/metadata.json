@@ -1,0 +1,6 @@
+{
+  "name": "AOTO Global Operations Dashboard",
+  "description": "A sleek, unified dashboard for distributed team operations, featuring deadline tracking, workload distribution, global broadcast updates, and local SQLite data management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
